@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=https://json.schemastore.org/aqua-packages.json
+packages:
+  - name: factory-ai/droid@v0.18.0
+    registry: local
